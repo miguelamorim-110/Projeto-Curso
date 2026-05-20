@@ -1,0 +1,65 @@
+{
+    "professores": {
+        "h1": [
+            "história",
+            "geografia"
+        ],
+        "h2": [
+            "portugues",
+            "redação",
+            "orientação de estudos"
+        ],
+        "h3": [
+            "matemática",
+            "orientação de estudos matematica"
+        ],
+        "João": [
+            "IA"
+        ]
+    },
+    "turmas": [
+        "1 A",
+        "1B",
+        "1C"
+    ],
+    "distribuicao": {
+        "h1": {
+            "história": {
+                "1 A": 2,
+                "1B": 2
+            },
+            "geografia": {
+                "1 A": 2,
+                "1C": 2
+            }
+        },
+        "h2": {
+            "portugues": {
+                "1 A": 4,
+                "1B": 4
+            },
+            "redação": {
+                "1 A": 2,
+                "1B": 2,
+                "1C": 2
+            },
+            "orientação de estudos": {
+                "1 A": 1,
+                "1B": 1,
+                "1C": 1
+            }
+        },
+        "h3": {
+            "matemática": {
+                "1 A": 4,
+                "1B": 4,
+                "1C": 2
+            },
+            "orientação de estudos matematica": {
+                "1 A": 1,
+                "1B": 1,
+                "1C": 1
+            }
+        }
+    }
+}
